@@ -1,0 +1,11 @@
+[
+  {
+    "filename": "sample-judgment.pdf",
+    "expected": {
+      "verdictKeywords": ["لهذه الأسباب", "تقرر المحكمة", "منطوق الحكم"],
+      "caseNumberContains": "2025/",
+      "amountContains": ["شيكل", "دينار"],
+      "mustContainAll": ["محكمة", "الدعوى"]
+    }
+  }
+]

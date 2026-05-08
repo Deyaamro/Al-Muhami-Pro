@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "reasons": [
+    "awarded_amounts_missing_or_untrusted"
+  ],
+  "verdictConfidence": 0.9,
+  "verdictSpanPreview": "لذلك تأسيسا على ما سبق تقرر المحكمة الحكم للمدعي ب إلزام الجهة المدعى عليها (شركة الاتحاد للتغليف) بدفع مبلغ وقدرة 14000 شيكل وتضمينها الرسوم والمصاريف ومبلغ 200 دينار أردني أتعاب ",
+  "awardedCount": 0,
+  "matchedPartyRoles": [
+    "defendant"
+  ]
+}

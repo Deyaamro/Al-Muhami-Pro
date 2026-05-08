@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-05-08T16:45:24.904Z",
+  "baselinePath": "scripts\\reports\\baseline-reading-engine.json",
+  "baselineFound": true,
+  "baselineAverageOverall": 45.5,
+  "currentAverageOverall": 32.9,
+  "overallDelta": -12.6,
+  "hasRegression": true,
+  "perCaseDelta": [
+    {
+      "id": "golden-001",
+      "baselineOverall": 33.7,
+      "currentOverall": 25,
+      "deltaOverall": -8.7
+    },
+    {
+      "id": "golden-002",
+      "baselineOverall": 57.3,
+      "currentOverall": 40.7,
+      "deltaOverall": -16.6
+    }
+  ]
+}

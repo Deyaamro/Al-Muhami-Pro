@@ -1,0 +1,22 @@
+{
+  "caseId": "golden-002",
+  "file": "الحكم الفاصل  استئناف ادريس 1.pdf",
+  "extractedChars": 4248,
+  "extractedUnits": 1,
+  "quality": {
+    "units": 1,
+    "totalChars": 4248,
+    "weakUnits": 0,
+    "weakRatio": 0,
+    "verdictSignalUnits": 1,
+    "score": 7.25
+  },
+  "verdictResolution": {
+    "source": "structured",
+    "confidence": 0.9,
+    "candidateCount": 0,
+    "verdictSpan": "لذلك تأسيسا على ما سبق تقرر المحكمة الحكم للمدعي ب إلزام الجهة المدعى عليها (شركة الاتحاد للتغليف) بدفع مبلغ وقدرة 14000 شيكل وتضمينها الرسوم والمصاريف ومبلغ 200 دينار أردني أتعاب محاماة ورد المطالبة فيما زاد عن ذلك."
+  },
+  "extractedAt": "2026-05-08T16:45:24.855Z",
+  "hasStructuredExtraction": true
+}

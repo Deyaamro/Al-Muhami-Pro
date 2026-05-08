@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "description": "Golden cases for reading accuracy evaluation",
+    "version": "1.0",
+    "createdBy": "manual_extraction",
+    "note": "Extracted manually from real Palestinian court judgments"
+  },
+  "cases": [
+    {
+      "id": "golden-001",
+      "ready": true,
+      "filePath": "scripts/fixtures/files/الحكم الفاصل استئناف منصور.pdf",
+      "courtName": "محكمة بداية الخليل",
+      "caseNumber": "حقوق 2020/492",
+      "judgmentDate": "2026-04-05",
+      "judge": "محمود ملحم",
+      "docType": "judgment",
+      "expectedVerdict": "تأسيساً على ما تقدم تقرر المحكمة بإلزام المدعى عليه بدفع للمدعي مبلغ 44850 شيكل مع تضمين المدعى عليه الرسوم النسبية و100 دينار أتعاب محاماة مع رد باقي المطالبات لعدم ثبوتها",
+      "expectedAmounts": {
+        "claimed": 179860,
+        "claimedCurrency": "شيكل",
+        "awarded": 44850,
+        "awardedCurrency": "شيكل",
+        "fees": 100,
+        "feesCurrency": "دينار أردني",
+        "breakdown": {
+          "مكافأة نهاية خدمة": 22500,
+          "بدل إجازات سنوية": 3450,
+          "بدل أعياد": 3450,
+          "بدل راحة أسبوعية": 2100,
+          "بدل ساعات إضافية": 22800
+        }
+      },
+      "expectedParties": {
+        "plaintiff": "كرم محمد جمال مناع ابو عيشه",
+        "defendant": "رجب محمد فهمي محمد رجب أبو سنينة",
+        "plaintiffLawyer": "منصور سنميح سلمان ابو عيشة",
+        "defendantLawyer": "غازي محمد خليل درابيع"
+      },
+      "expectedLegalArticles": [
+        "المادة 42 فقرة 2 قانون العمل رقم 7 لسنة 2000"
+      ],
+      "workPeriod": "2004 إلى 2019 (15 سنة)",
+      "lastSalary": 2700
+    },
+    {
+      "id": "golden-002",
+      "ready": true,
+      "filePath": "scripts/fixtures/files/الحكم الفاصل  استئناف ادريس 1.pdf",
+      "courtName": "محكمة صلح الخليل",
+      "caseNumber": "حقوق 2024/175",
+      "judgmentDate": "2026-04-23",
+      "judge": "بهاء حجة",
+      "docType": "judgment",
+      "expectedVerdict": "تأسيساً على ما سبق تقرر المحكمة بإلزام الجهة المدعى عليها (شركة الاتحاد للتغليف) بدفع مبلغ وقدرة 14000 شيكل وتضمينها الرسوم والمصاريف ومبلغ 200 دينار أردني أتعاب محاماة ورد المطالبة فيما زاد عن ذلك",
+      "expectedAmounts": {
+        "claimed": 46100,
+        "claimedCurrency": "شيكل",
+        "awarded": 14000,
+        "awardedCurrency": "شيكل",
+        "fees": 200,
+        "feesCurrency": "دينار أردني",
+        "breakdown": {
+          "مكافأة نهاية خدمة": 11000,
+          "بدل إجازات سنوية": 3000
+        },
+        "rejected": {
+          "بدل فصل تعسفي": 24000,
+          "بدل إشعار": 3000,
+          "سبب الرفض": "عجز المدعي عن إثبات واقعة الفصل التعسفي"
+        }
+      },
+      "expectedParties": {
+        "plaintiff": "محمد صالح عبد الرحمن أبو داهود",
+        "defendant": "شركة الاتحاد للتغليف",
+        "plaintiffLawyer": "سامح أبو عيشة و/أو منصور أبو عيشة",
+        "defendantLawyer": "نور الدين أبو ميزر"
+      },
+      "expectedLegalArticles": [
+        "المادة 45 قانون العمل رقم 7 لسنة 2000",
+        "المادة 1/74 قانون العمل",
+        "المادة 3/46 قانون العمل",
+        "المادة 28 قانون البينات رقم 4 لسنة 2001"
+      ],
+      "expectedCaseReferences": [
+        "نقض مدني 2013/828 بتاريخ 2014/10/1",
+        "نقض 2021/569 بتاريخ 2023/9/25",
+        "نقض 2024/262 بتاريخ 2024/10/10"
+      ],
+      "workPeriod": "2020/8 إلى 2024/5/22",
+      "lastSalary": 3000
+    }
+  ]
+}

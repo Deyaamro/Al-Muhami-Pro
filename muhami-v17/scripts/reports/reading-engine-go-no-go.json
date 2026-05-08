@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-05-08T16:45:24.910Z",
+  "decision": "NO_GO",
+  "go": false,
+  "thresholds": {
+    "overall": 80,
+    "verdict": 85,
+    "amounts": 80,
+    "parties": 70,
+    "noRegression": true
+  },
+  "metrics": {
+    "averageOverall": 32.9,
+    "averageVerdict": 48.5,
+    "averageAmounts": 0,
+    "averageParties": 50,
+    "hasRegression": true,
+    "overallDeltaVsBaseline": -12.6
+  },
+  "exitChecks": {
+    "overallPass": false,
+    "verdictPass": false,
+    "amountsPass": false,
+    "partiesPass": false,
+    "noRegressionPass": false
+  }
+}

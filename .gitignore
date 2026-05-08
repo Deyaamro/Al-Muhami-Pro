@@ -1,0 +1,9 @@
+# Workspace root — keep sensitive/local artifacts out of Git
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
